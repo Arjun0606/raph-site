@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Raph</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; background: #FAFAF8; color: #1B3A4B; line-height: 1.7; padding: 40px 20px; max-width: 720px; margin: 0 auto; }
+        h1 { font-size: 28px; margin-bottom: 8px; }
+        h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; color: #1B3A4B; }
+        p, li { font-size: 15px; color: #4A5568; margin-bottom: 12px; }
+        ul { padding-left: 24px; margin-bottom: 16px; }
+        .date { font-size: 13px; color: #999; margin-bottom: 32px; }
+        a { color: #FF6B4A; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+        th, td { padding: 10px 12px; border: 1px solid #E2E8F0; text-align: left; font-size: 14px; }
+        th { background: #1B3A4B; color: white; font-weight: 600; }
+        td { color: #4A5568; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective Date: March 27, 2026</p>
+
+    <p>Raph ("we," "our," or "the app") is an AI-powered pet food scanner and health intelligence app for dogs and cats. Your privacy matters to us. This policy explains what data we collect, why, how it's used, and your rights.</p>
+
+    <h2>1. Data We Collect</h2>
+
+    <table>
+        <tr><th>Data Type</th><th>What</th><th>Why</th></tr>
+        <tr><td>Account</td><td>Apple ID email, user ID</td><td>Authentication via Sign in with Apple</td></tr>
+        <tr><td>Pet Profiles</td><td>Name, species, breed, age, weight, gender, spay/neuter status, medical conditions, allergies, vet info, microchip ID</td><td>Personalized food scoring and health insights</td></tr>
+        <tr><td>Pet Photos</td><td>Photos you upload of your pet</td><td>Display on pet profile and home screen</td></tr>
+        <tr><td>Food Scans</td><td>Food photos, barcodes, ingredient lists, AI-generated scores and analysis</td><td>Analyze pet food safety and nutritional quality</td></tr>
+        <tr><td>Medications</td><td>Medication names, dosages, schedules, logs</td><td>Medication tracking and reminders</td></tr>
+        <tr><td>Vaccinations</td><td>Vaccine names, dates, vet info</td><td>Vaccination record keeping</td></tr>
+        <tr><td>Chat Messages</td><td>Messages you send to the AI pet assistant</td><td>Provide personalized pet health advice</td></tr>
+        <tr><td>Subscription Status</td><td>Purchase history for in-app subscriptions</td><td>Manage Pro features access</td></tr>
+    </table>
+
+    <h2>2. Third-Party Services</h2>
+
+    <p>We share specific data with the following third-party services to provide app functionality:</p>
+
+    <h3 style="font-size:16px; margin-top:20px;">OpenAI</h3>
+    <p>When you scan food, use the AI chat, or view breed profiles, your request is processed by OpenAI's API. Data sent to OpenAI includes:</p>
+    <ul>
+        <li>Food label photos (for ingredient analysis)</li>
+        <li>Your pet's profile information (name, species, breed, age, weight, medical conditions, allergies) to personalize the analysis</li>
+        <li>Chat messages you send to the pet assistant</li>
+    </ul>
+    <p>OpenAI processes this data via their API and does not use API data to train their models. OpenAI retains API data for up to 30 days for abuse monitoring, then deletes it. See <a href="https://openai.com/policies/api-data-usage-policies" target="_blank">OpenAI's API Data Usage Policy</a>.</p>
+
+    <h3 style="font-size:16px; margin-top:20px;">Supabase</h3>
+    <p>Your account data, pet profiles, food scans, medications, and vaccinations are stored securely in our Supabase database with row-level security — you can only access your own data. Pet photos are stored in Supabase Storage. See <a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a>.</p>
+
+    <h3 style="font-size:16px; margin-top:20px;">Apple</h3>
+    <p>We use Sign in with Apple for authentication and Apple's StoreKit for subscription management. Apple processes your payment information directly — we never see your payment details.</p>
+
+    <h2>3. Data We Do NOT Collect</h2>
+    <ul>
+        <li>We do not use any analytics or tracking SDKs</li>
+        <li>We do not serve advertisements</li>
+        <li>We do not sell, rent, or share your data with advertisers or data brokers</li>
+        <li>We do not track you across other apps or websites</li>
+        <li>We do not collect your precise location</li>
+        <li>We do not access your contacts, calendar, or other personal data</li>
+    </ul>
+
+    <h2>4. Device Permissions</h2>
+    <ul>
+        <li><strong>Camera:</strong> Used to scan food barcodes and photograph ingredient labels. Photos are only used for analysis and are not stored beyond what you choose to save.</li>
+        <li><strong>Photo Library:</strong> Used to select pet photos and food label images from your gallery.</li>
+        <li><strong>Notifications:</strong> Optional. Used for medication reminders, health tips, scan reminders, and daily health log prompts. Each type can be toggled independently in Settings.</li>
+    </ul>
+
+    <h2>5. Data Security</h2>
+    <p>All data is transmitted over HTTPS/TLS encryption. Our database uses row-level security policies ensuring users can only access their own data. Authentication is handled through Apple's secure Sign in with Apple service. API keys are stored securely and never exposed to the client.</p>
+
+    <h2>6. Data Retention and Deletion</h2>
+    <p>Your data is retained as long as your account is active. You can delete your account at any time from Settings > Delete Account. When you delete your account:</p>
+    <ul>
+        <li>All pet profiles, food scans, medications, vaccination records, and your user profile are permanently deleted from our database</li>
+        <li>Pet photos are removed from storage</li>
+        <li>This action is irreversible</li>
+    </ul>
+    <p>You can also export your data as JSON from Settings > Export Pet Data before deleting your account.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Raph is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+
+    <h2>8. International Data Transfers</h2>
+    <p>Your data may be processed and stored on servers located in the United States (OpenAI, Supabase). By using Raph, you consent to the transfer of your data to the United States.</p>
+
+    <h2>9. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+        <li><strong>Access</strong> your data (via the app or by contacting us)</li>
+        <li><strong>Export</strong> your data (Settings > Export Pet Data)</li>
+        <li><strong>Delete</strong> your data (Settings > Delete Account)</li>
+        <li><strong>Withdraw consent</strong> for AI processing (contact us to disable AI features)</li>
+    </ul>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. We will notify you of significant changes through the app. The "Effective Date" at the top reflects the latest revision.</p>
+
+    <h2>11. Contact Us</h2>
+    <p>If you have questions about this privacy policy or your data, contact us at:</p>
+    <p>Email: <a href="mailto:karjunvarma2001@gmail.com">karjunvarma2001@gmail.com</a></p>
+    <p>X (Twitter): <a href="https://x.com/Arjun06061" target="_blank">@Arjun06061</a> — DMs open</p>
+
+    <p style="margin-top:48px; font-size:13px; color:#999;">&copy; 2026 Raph. All rights reserved.</p>
+</body>
+</html>
